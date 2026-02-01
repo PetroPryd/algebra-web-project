@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Worldskills</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/news.css">
+    <link rel="stylesheet" href="../css/news1.css">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<body>
+
+<section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1>
+            Student Josip Stanešić is the 12th world systemist<br>
+            and winner of the Medal of Excellence.
+        </h1>
+    </div>
+</section>
+
+<main class="article-container">
+    <a href="/html/news.html" class="btn btn-outline-warning back-to-news">
+        ← Back to News
+    </a>
+
+    <h2>WorldSkills Competition - Kazan 2026.</h2>
+    <div class="article-divider"></div>
+
+    <p>
+        After a year of preparation for the WorldSkills Kazan 2019 competition, which attracted 1,300 competitors from all over the world, 
+        the effort was well worth it. Josip, a 3rd year undergraduate student in Systems Engineering, won 12th place in the skill IT Networks 
+        and System Administration and won the Medal of Excellence! Congratulations to Josip and also to his/our mentors who prepared him for this
+         competition - Head of Systems Engineering Silvij Papić, Head of the Department of Operating Systems Vedran Dakić and Assistant Professor 
+         of Systems Engineering - Jasmin Redžepagić. Congratulations also to our 3rd year undergraduate student in Software Engineering Josip 
+         Horvat and our mentor, Head of the Department of Software Engineering - Goran Đambič, for winning 16th place in the skill IT Software 
+         Solutions for Business.
+    </p>
+
+    <div class="container my-5">
+        <div class="row g-4">
+            <div class="col-md-6">
+                <img src="/img/galerija1.jpg"
+                    class="img-fluid rounded shadow gallery-img"
+                    data-bs-toggle="modal"
+                    data-bs-target="#galleryModal"
+                    data-bs-slide-to="0">
+            </div>
+            <div class="col-md-6">
+                <img src="/img/galerija2.jpg"
+                    class="img-fluid rounded shadow gallery-img"
+                    data-bs-toggle="modal"
+                    data-bs-target="#galleryModal"
+                    data-bs-slide-to="1">
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="galleryModal" tabindex="-1">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content bg-dark">
+                <div class="modal-body p-0">
+                    <div id="galleryCarousel" class="carousel slide" data-bs-ride="false">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="/img/galerija1.jpg" class="d-block w-100" alt="">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="/img/galerija2.jpg" class="d-block w-100" alt="">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button"
+                            data-bs-target="#galleryCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+
+                        <button class="carousel-control-next" type="button"
+                            data-bs-target="#galleryCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="video-wrapper my-5">
+        <video controls class="video-player">
+            <source src="/video/worldskills.mp4" type="video/mp4">
+        </video>
+    </div>
+</main>
+
+<footer class="bg-dark text-white text-center py-4 mt-auto">
+    <section class="footer-hero">
+        <div class="footer-hero-content">
+            <h2>BE EXCELLENT AT WHAT YOU LOVE</h2>
+            <span class="footer-accent">SPARK</span>
+        </div>
+    </section>
+    <p class="mb-0">&copy; 2026 Algebra University College</p>
+</footer>
+
+</body>
+</html>
+
+<script>
+
+    const galleryModal = document.getElementById('galleryModal');
+
+    galleryModal.addEventListener('show.bs.modal', function (event) {
+        const img = event.relatedTarget;
+        const slideIndex = img.getAttribute('data-bs-slide-to');
+
+        const carousel = bootstrap.Carousel.getOrCreateInstance(
+            document.getElementById('galleryCarousel')
+        );
+
+        carousel.to(slideIndex);
+    });
+
+</script>
+
